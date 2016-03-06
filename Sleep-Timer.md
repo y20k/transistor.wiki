@@ -65,3 +65,7 @@ The user should be able to tell Transistor to stop Playback after a set period o
 
 ### Related discussion in issue tracker
 [Issue 43: Sleep timer button in Playback screen](https://github.com/y20k/transistor/issues/43)
+
+### Prototype Screenshots
+![2016-03-06 12 50 52](https://cloud.githubusercontent.com/assets/9103935/13554227/ae1ca040-e3a2-11e5-9104-2d131f20e8e1.png)
+![2016-03-06 12 51 21](https://cloud.githubusercontent.com/assets/9103935/13554228/ae20e038-e3a2-11e5-9432-a414e5931975.png)
