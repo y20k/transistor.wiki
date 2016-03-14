@@ -7,11 +7,7 @@ Add the ability to create a station shortcut on the Home screen from within the 
 * When the user taps on the shortcut Transistor opens in detail view and immediately starts playback of the station
 
 ### How should it behave in edge cases
-**Renaming (version A)**
-* The user should be able to rename a shortcut (on Home screen) and a Station (within Transistor) independently. 
-* Changes on either one of them should not affect the other
-
-**Renaming (version B)**
+**Renaming**
 * Station names can only be changed within Transistor itself
 * Name changes within Transistor should be reflected by the shortcut on the Home screen.
 
@@ -22,8 +18,13 @@ Add the ability to create a station shortcut on the Home screen from within the 
 
 ### Possible implementation problems
 **Transistor does not have unique station IDs**
-* That could be a problem when trying to keep track of the state of a station in two places (Home screen, Transistor). Since Transistor stores its stations as files, a shortcut would probably try to tie itself to a file. The proposed Renaming scheme "version A" would for example be harder to implement since a rename within Transistor changes the file name.
+* That could be a problem when trying to keep track of the state of a station in two places (Home screen, Transistor). Since Transistor stores its stations as files, a shortcut would probably try to tie itself to a file.
 * There is one unique identifier though: the stream URL. A shortcut could try to find its station by reading all stations into memory - but that is maybe a too complicated solution.
 
 ### Related discussion in issue tracker
 [Issue 53: Station shortcut on desktop](https://github.com/y20k/transistor/issues/53)
+
+### Artwork ###
+Example Station Shortcut Icon
+
+![example](https://cloud.githubusercontent.com/assets/9103935/13752316/7362aac2-ea0e-11e5-8fbc-b49c270337a7.png)
