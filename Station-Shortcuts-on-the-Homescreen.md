@@ -25,6 +25,9 @@ Add the ability to create a station shortcut on the Home screen from within the 
 [Issue 53: Station shortcut on desktop](https://github.com/y20k/transistor/issues/53)
 
 ### Artwork ###
-Example Station Shortcut Icon
+**Example Station Shortcut Icon**
 
 ![example](https://cloud.githubusercontent.com/assets/9103935/13752316/7362aac2-ea0e-11e5-8fbc-b49c270337a7.png)
+
+**Final Artwork**
+![2016-03-17 16 44 35](https://cloud.githubusercontent.com/assets/9103935/13872563/da01beaa-eceb-11e5-8999-b78c2564001d.png)
