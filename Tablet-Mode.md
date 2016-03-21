@@ -1,4 +1,4 @@
-### This is (probably) the final layout
+### This is (probably) the final and working layout
 ![screenshot from 2016-03-21 21-48-22](https://cloud.githubusercontent.com/assets/9103935/13933731/fca7d1a4-efae-11e5-9872-46fe88eb9ba5.png)
 
 ### This is an early test
