@@ -1,3 +1,9 @@
+### Related discussions in issue tracker
+[Issue 58: Better notification](https://github.com/y20k/transistor/issues/58)
+
+[Issue 70: Implement MediaSession](https://github.com/y20k/transistor/issues/78)
+
+
 ### Prototype 1: [Notification.MediaStyle](http://developer.android.com/reference/android/app/Notification.MediaStyle.html) on a phone.
 
 **Collapsed Version**
