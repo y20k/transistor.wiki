@@ -1,13 +1,14 @@
-### Prototype 1: [Notification.MediaStyle](http://developer.android.com/reference/android/app/Notification.MediaStyle.html) on Android 6 on a phone.
+### Prototype 1: [Notification.MediaStyle](http://developer.android.com/reference/android/app/Notification.MediaStyle.html) on a phone.
 
 **Collapsed Version**
-![notification-collapsed-phone-001](https://cloud.githubusercontent.com/assets/9103935/15192899/9becc376-17bb-11e6-88ff-62d8ae190b0a.png)
 
+![notification-collapsed-phone-001](https://cloud.githubusercontent.com/assets/9103935/15193055/547af21e-17bc-11e6-8db6-5d02bfe8913b.png)
 
 **Expanded Version**
-![notification-expanded-phone-001](https://cloud.githubusercontent.com/assets/9103935/15192904/a041ba76-17bb-11e6-9cb7-e37c73316a12.png)
 
-### Prototype 6: [Notification.MediaStyle](http://developer.android.com/reference/android/app/Notification.MediaStyle.html) on Android 6 on a watch.
+![notification-expanded-phone-001](https://cloud.githubusercontent.com/assets/9103935/15193058/587e7d90-17bc-11e6-9f6d-e594cc58bc16.png)
+
+### Prototype 6: [Notification.MediaStyle](http://developer.android.com/reference/android/app/Notification.MediaStyle.html) on a watch.
 
 **Collapsed Version**
 
