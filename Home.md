@@ -1,4 +1,7 @@
-Welcome to the Transistor wiki!
+# Useful ADB commands
 
-Table of contents
-* [Specifications for upcoming features](https://github.com/y20k/transistor/wiki/Specifications-for-upcoming-features)
+### Start last used station
+`adb shell am start -n "org.y20k.transistor/org.y20k.transistor.MainActivity" -a "org.y20k.transistor.action.SHOW_PLAYER" --ez "LAST_STATION" true --ez "PLAYBACK_STATE" true`
+
+### Start a station that is in the current list of stations
+`adb shell am start -n "org.y20k.transistor/org.y20k.transistor.MainActivity" -a "org.y20k.transistor.action.SHOW_PLAYER" --es "STREAM_URI" "http://live.kcsb.org:80/KCSB_128" --ez "PLAYBACK_STATE" true`
